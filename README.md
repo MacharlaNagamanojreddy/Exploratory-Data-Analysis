@@ -55,12 +55,6 @@ In the notebook, change the `pd.read_csv(...)` path in the first data cell to wh
 |---|---|
 | [`project 1.ipynb`](<project 1.ipynb>) | Loading, cleaning and all visualisations |
 
-## Ideas for next steps
-
-- Plot incidents on a map using the `latitude` and `longitude` columns.
-- Break the yearly trend down by region or attack type.
-- Rank the most active groups, and add confidence notes where the group is unknown.
-
 ## Author
 
 **Macharla Naga Manoj Reddy** · [GitHub](https://github.com/MacharlaNagamanojreddy) · [LinkedIn](https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/)
